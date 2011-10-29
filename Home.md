@@ -1,7 +1,5 @@
-This is the official repository for Citation Style Language (CSL) styles.
+This is the official repository for [[Citation Style Language|http://citationstyles.org]] (CSL) styles. An interface for browsing, searching, and filtering the styles from this repository can be found at http://www.zotero.org/styles.
 
-# Pages
+# Contributing Styles
 
-* [[Validation]]
-* [[requesting styles or submitting bug reports]]
-* [[repository policies]]
+We more than welcome your help in adding new styles and updating existing ones. If you want to contribute a (modified) style, make sure it meets our [[style requirements]], and follow the instructions for [[submitting styles]].
