@@ -10,4 +10,4 @@ We welcome your help in adding new styles and updating existing ones. If you wan
 
 # Requesting Styles
 
-See http://www.zotero.org/support/requesting_styles.
+See [[Requesting Styles]].
