@@ -18,4 +18,4 @@ Publications by the same publisher (e.g. "Nature" and "Nature Biotechnology") of
 
 ## Changes to Existing Styles
 
-Requests for changes to existing CSL styles is very similar to requesting new styles. In many cases, there already will be a forum thread for your style of interest. Provide clear documentation that shows how the existing CSL style should be improved.
+Making requests for changes to existing CSL styles is very similar to requesting new styles. In many cases, there already will be a forum thread for your style of interest. Provide clear documentation that shows how the existing CSL style should be improved.
