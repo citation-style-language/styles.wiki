@@ -10,7 +10,7 @@ We welcome your help in adding new styles and updating existing ones. If you wan
 
 # Requesting Styles
 
-If you find editing CSL styles too daunting or difficult, you can put in a [[Requesting Styles|style request]] instead.
+If you find editing CSL styles too daunting or difficult, you can put in a [[style request|Requesting Styles]] instead.
 
 # Troubleshooting Styles
 
