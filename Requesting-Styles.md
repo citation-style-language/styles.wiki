@@ -17,3 +17,5 @@ A few members of the Zotero user community donate time to create and update CSL 
 Publications by the same publisher (e.g. "Nature" and "Nature Biotechnology") often share the same style. To avoid having to maintain exact duplicates in the [[style repository|http://www.zotero.org/styles]], CSL supports dependent styles. A dependent CSL style (e.g. "Nature Biotechnology") simply points to the more generic independent CSL style with the same style formatting ("Nature"). Creating dependent styles is much faster than creating independent styles, so please mention in your style request whether the requested style is already present in the [[style repository|http://www.zotero.org/styles]] under another name.
 
 ## Changes to Existing Styles
+
+Requests for changes to existing CSL styles is very similar to requesting new styles. In many cases, there already will be a forum thread for your style of interest. Provide clear documentation that shows how the existing CSL style should be improved.
