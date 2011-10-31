@@ -6,7 +6,7 @@ See http://citationstyles.org/citation-style-language/editing-styles/.
 
 # Contributing Styles (and Locales)
 
-We welcome your help in adding new styles and updating existing ones. If you want to contribute a (modified) style, make sure it meets our [[style requirements]], and follow the instructions for [[submitting styles]]. For instructions on how to help translating the CSL locale files, see the [[wiki of the locales repository|https://github.com/citation-style-language/locales/wiki]].
+We welcome your help in adding new styles and updating existing ones. If you want to contribute a (modified) style, make sure it [[validates|Validation]] and meets our [[style requirements]], and follow the instructions for [[submitting styles]]. For instructions on how to help translating the CSL locale files, see the [[wiki of the locales repository|https://github.com/citation-style-language/locales/wiki]].
 
 # Requesting Styles
 
