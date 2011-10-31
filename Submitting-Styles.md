@@ -1,6 +1,6 @@
 # Submitting Styles
 
-Once you have made sure that your (modified) style [[validates|https://github.com/citation-style-language/styles/wiki/Validation]] and meets the other requirements, you can submit your style for inclusion in the style repository. Submitting can be done in two ways.
+Once you have made sure that your (modified) style [[validates|https://github.com/citation-style-language/styles/wiki/Validation]] and meets our [[style requirements]], you can submit your style for inclusion in the style repository. Submitting can be done in two ways.
 
 ## gist.github.com (quick & easy)
 
