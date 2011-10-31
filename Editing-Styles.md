@@ -8,3 +8,5 @@ The following sources are good starting points to learn how to edit CSL styles:
 ## Start from the Right Style
 
 Before you begin editing a style, make sure you start with the most recent version available in the [[style repository|http://www.zotero.org/styles]]. This is especially important for Zotero users. If you ever used a version of Zotero prior to 2.1, the "styles" directory in your Zotero data directory will likely still contain styles in the older CSL 0.8.1 format (Zotero internally upgrades these to CSL 1.0). If you already have a customized CSL 0.8.1 style that you would like to edit further, consider [[upgrading it to CSL 1.0|http://citationstyles.org/downloads/upgrade-notes.html#updating-csl-0-8-styles]] to take advantage of the newest CSL features.
+
+CSL 0.8.1 and 1.0 styles can be easily distinguished by looking at the ```<style/>``` element at the top of the style. CSL 1.0 styles include a ```version``` attribute on this element with a value of "1.0", e.g. ```<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0">```. CSL 0.8.1 styles lack this attribute. 
