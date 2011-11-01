@@ -1,9 +1,8 @@
 At this point there are no dedicated tools to create or modify CSL styles. However, styles can be edited manually in any (plain) text editor (e.g. Notepad on Windows and TextEdit on Mac OS X). Note that text editors with XML support can be of great benefit by offering features like syntax highlighting and real-time validation. Popular choices are the [[oXygen XML Editor|http://www.oxygenxml.com/]], [[Emacs in nXML mode|http://www.thaiopensource.com/nxml-mode/]], and [[jEdit|http://www.jedit.org/]] (the latter does not offer RELAX NG XML validation).
 
-The following sources are good starting points to learn how to edit CSL styles:
+Currently most documentation for editing CSL styles can be found at:
 
-* http://citationstyles.org/downloads/primer.html
-* http://www.zotero.org/support/dev/citation_styles
+* http://citationstyles.org/citation-style-language/documentation/
 
 ## Start from the Right Style
 
