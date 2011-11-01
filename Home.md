@@ -2,7 +2,7 @@ This is the official repository for [[Citation Style Language|http://citationsty
 
 # Editing Styles
 
-See http://citationstyles.org/citation-style-language/editing-styles/.
+[[Editing Styles]].
 
 # Contributing Styles (and Locales)
 
