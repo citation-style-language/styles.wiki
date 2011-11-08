@@ -1,6 +1,6 @@
 # Requesting Styles
 
-A few members of the Zotero user community donate time to create and update CSL styles in response to user requests. Their time is limited, so please follow the instructions below to make the process of requesting styles as efficient as possible. Your request is more likely to be fulfilled if your style is widely used (e.g., we don't have the time to create custom styles some professors require their students to use). Alternatively, you can also try [[editing CSL styles|http://citationstyles.org/citation-style-language/editing-styles/]] yourself.
+A few members of the Zotero user community donate time to create and update CSL styles in response to user requests. Their time is limited, so please follow the instructions below to make the process of requesting styles as efficient as possible. Your request is more likely to be fulfilled if your style is widely used (e.g., we don't have the time to create custom styles some professors require their students to use). Alternatively, you can also try [[editing CSL styles|editing styles]] yourself.
 
 ## New Styles
 
