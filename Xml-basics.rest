@@ -1,0 +1,68 @@
+XML Basics
+~~~~~~~~~~
+
+A basic understanding of XML is necessary to edit CSL styles and locale files.
+Feel free to skip this section if you already have experience with XML or HTML.
+
+Let's take a look at the following piece of CSL XML:
+
+```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0">
+      <info>
+        <title>Academic Medicine</title>
+        <id>http://www.zotero.org/styles/academic-medicine</id>
+        <link href="http://www.zotero.org/styles/vancouver" rel="independent-parent"/>
+        <category citation-format="numeric"/>
+        <category field="medicine"/>
+        <updated/>
+      </info>
+    </style>
+```
+
+There are several concepts and terms you need to be familiar with. These are:
+
+- **XML Declaration**. The first line of any style or locale file should always
+  be the XML declaration. It most cases, this will be ``<?xml version="1.0"
+  encoding="utf-8"?>``. This line designates the document as XML, and specifies
+  the XML version ("1.0") and character encoding ("utf-8") used.
+
+- **Elements and Hierarchy**. The basic building blocks of XML documents are
+  elements, which are hierarchically structured. Each XML document contains a
+  single root element (for CSL styles this is ``<style/>``). If an element
+  contains other elements, the parent element is split into a start tag
+  (``<style>``) and an end tag (``</style>``). In our example, the ``<style/>``
+  element has one child element, ``<info/>``. This element has several children
+  of its own, which are grandchildren of the grandparent ``<style/>`` element.
+  Element tags are always wrapped in less-than ("<") and greater-than (">")
+  characters (e.g. ``<style>``). For an empty-element tag, ">" is preceded by a
+  forward-slash (e.g. ``<category/>``), while for end tags "<" is followed by a
+  forward-slash (e.g. ``</style>``). Indentation (with spaces or tabs) helps
+  showing the hierarchical levels.
+
+- **Attributes and Element Content**. There are two ways to add additional
+  information to elements. First, XML elements can carry one or more attributes
+  (the order of attributes on an element is arbitrary). Every attribute needs a
+  value. For example, the style element carries a ``version`` attribute, set to
+  value of "1.0", indicating that the style is CSL 1.0. Secondly, elements can
+  store non-element content between start and end tags, e.g. the content of the
+  ``<id/>`` element is "http://www.zotero.org/styles/academic-medicine".
+
+- **Escaping**. Some characters have to be substituted when used for purposes
+  other than for defining the XML structure (e.g. when used in attribute values
+  or non-element content), or, in the case of the ampersand ("&"), for
+  substitution itself. Escape sequences are "&lt;" for "<", "&gt;" for ">",
+  "&amp;" for "&", "&apos;" for ', and "&quot;" for ". For example, the link
+  "http://domain.com/?tag=a&id=4" should be escaped as ``<link
+  href="http://domain.com/?tag=a&amp;id=4"/>``.
+
+- **Well-formedness and Schema Validity**. Unlike HTML, XML does not allow for
+  any markup errors. Any error, like forgetting an end tag, having more than one
+  root element, or incorrect escaping will break the XML document and prevent it
+  from being processed. XML documents that follow the XML specification and
+  don't contain any errors are "well-formed". For well-formed styles and locale
+  files there is a second level of testing, involving the CSL schema. This
+  schema describes which elements and attributes are allowed, and how they must
+  be used. When a style or locale file is tested against the schema rules (this
+  is called "validation") and passes, the file is valid CSL. Only well-formed
+  and valid CSL files can be expected to work properly.
