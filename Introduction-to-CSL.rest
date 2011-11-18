@@ -1,7 +1,18 @@
 Introduction to CSL
 ===================
 
-.. contents::
+.. contents:: **Table of Contents**
+
+Preface
+~~~~~~~
+
+This is an introduction to the Citation Style Language (CSL) and the
+technologies it uses (e.g., XML), and a tutorial for creating and modifying CSL
+styles and locale files. This guide does not discuss all the features of CSL.
+For that, you can consult the (more technical) `CSL 1.0 specification`_,
+which we will reference throughout this guide.
+
+.. _CSL 1.0 specification: http://citationstyles.org/downloads/specification.html
 
 XML Basics
 ~~~~~~~~~~
