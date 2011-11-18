@@ -1,8 +1,12 @@
+Introduction to CSL
+===================
+
+.. contents::
+
 XML Basics
 ~~~~~~~~~~
 
-A basic understanding of XML is necessary to edit CSL styles and locale files.
-Feel free to skip this section if you already have experience with XML or HTML.
+For those new to XML (or HTML), this section gives a short overview of what you need to know about XML in order to edit CSL styles and locale files.
 
 Let's take a look at the following piece of CSL XML:
 
@@ -60,9 +64,9 @@ There are several concepts and terms you need to be familiar with. These are:
   any markup errors. Any error, like forgetting an end tag, having more than one
   root element, or incorrect escaping will break the XML document and prevent it
   from being processed. XML documents that follow the XML specification and
-  don't contain any errors are "well-formed". For well-formed styles and locale
+  are error-free are "well-formed". For well-formed styles and locale
   files there is a second level of testing, involving the CSL schema. This
-  schema describes which elements and attributes are allowed, and how they must
+  schema describes which elements and attributes are allowed and how they must
   be used. When a style or locale file is tested against the schema rules (this
   is called "validation") and passes, the file is valid CSL. Only well-formed
   and valid CSL files can be expected to work properly.
