@@ -19,7 +19,7 @@ Let's take a look at the following piece of CSL XML:
         <link href="http://www.zotero.org/styles/vancouver" rel="independent-parent"/>
         <category citation-format="numeric"/>
         <category field="medicine"/>
-        <updated/>
+        <updated>2011-10-10T23:31:02+00:00</updated>
       </info>
     </style>
 ```
