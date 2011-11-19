@@ -1,5 +1,5 @@
-Introduction to CSL
-===================
+Introduction to Editing CSL
+===========================
 
 .. contents:: **Table of Contents**
 
@@ -124,3 +124,84 @@ There are several concepts and terms you need to be familiar with. These are:
   be used. When a style or locale file is tested against the schema rules (this
   is called "validation") and passes, the file is valid CSL. Only well-formed
   and valid CSL files can be expected to work properly.
+
+Tools for Editing
+~~~~~~~~~~~~~~~~~
+
+Text/XML editors
+^^^^^^^^^^^^^^^^
+
+CSL styles and locales can be edited with any plain text editor. However, editors with XML support can make editing easier with features like automatic indenting, tag closing, and real-time testing
+for well-formedness and schema validation. Suitable editors include `Notepad++ <http://notepad-plus-plus.org/>`_ for Windows, `TextWrangler <http://www.barebones.com/products/textwrangler/>`_ for MacOS X, and the cross-platform
+`<oXygen/> XML Editor <http://www.oxygenxml.com/>`_ (commercial), `GNU Emacs <http://www.gnu.org/software/emacs/>`_ (in `nXML mode <http://www.thaiopensource.com/nxml-mode/>`_) and 
+`jEdit <http://www.jedit.org/>`_. The latter is described in more detail below.
+
+jEdit
+'''''
+
+|link| `jEdit <http://www.jedit.org/>`_ is an open source cross-platform
+Java-based text editor, which can be turned into a powerful XML editor by
+installing the "XML" plugin. Follow these instructions to set up jEdit for
+editing CSL styles and locales:
+
+1. Install jEdit
+2. Run jEdit, and open the Plugin Manager ("Plugins" > "Plugin Manager..."). Go
+   to the "Install" tab, select the "XML" plugin and click the "Install" button
+   (this will also install the "SideKick" plugin). The plugin will add an "XML"
+   menu entry in the "Plugins" menu.
+3. CSL XML files should preferably be indented with 2 spaces per level.
+   Indentation settings can be set via "Utilities" > "Global Options..." under
+   jEdit/Editing. Set "Tab width" and "Indent width" to "2", and check the "Soft
+   (emulated with spaces) tabs" checkbox. You can now automatically (re)indent
+   your XML file via "Plugins" > "XML" > "Indent XML".
+4. To enable real-time validation against the CSL schema, |link| `download
+   <https://github.com/citation-style-language/schema/zipball/v1.0>`_ (and
+   unzip) the CSL 1.0 schema. Select the schema in jEdit ("Plugins" > "XML" >
+   "Set Schema...", click the "Browse..." button, and select the "csl.rnc"
+   file). Check the "Parse on Keystroke" option found under "Plugins" >
+   "SideKick" to enable real-time validation.
+
+XML Validators
+^^^^^^^^^^^^^^
+
+Instead of validating directly in the text editor, you can also use a dedicated
+XML validator. Validators that support the Relax NG Compact format of the CSL
+schema include the command-line tools |link| `Jing
+<http://www.thaiopensource.com/relaxng/jing.html>`_ and |link| `RNV
+<http://www.davidashen.net/rnv.html>`_, and the online Jing-powered |link|
+`Validator.nu <http://validator.nu/>`_.
+
+Validating with Validator.nu
+''''''''''''''''''''''''''''
+
+To use the online XML validator |link| `Validator.nu <http://validator.nu/>`_:
+
+1. Select the style you want to validate. When using "Address" option, provide
+   the URL to the style. With "File Upload", select the style file on your
+   computer. With "Text Field", paste the style code into the text box.
+
+2. Enter the URL to the CSL 1.0 schema into the "Schemas" text field:
+   https://github.com/citation-style-language/schema/raw/v1.0/csl.rnc
+
+3. Check the "Be lax about HTTP Content-Type" check-box and select the "XML;
+   don't load external entities" option in the "Parser" drop-down menu.
+   
+4. Click the "Validate" button. While you can generally ignore warnings, you
+   should pay attention to errors. If your style is well-formed and conforms to
+   the CSL schema, you will get the message:
+
+    | The document validates according to the specified schema(s) and to
+    | additional constraints checked by the validator.
+
+Zotero's Preview and Reference Test panes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The |link| `Zotero <http://www.zotero.org>`_ reference manager comes with two
+tools for editing CSL styles. After installing the Zotero Firefox add-on, you
+can access the **Zotero Preview pane** by entering
+"chrome://zotero/content/tools/cslpreview.xul" in the Firefox address bar. The
+Preview pane generates citations and bibliographies for all installed CSL
+styles, using the items selected in the library of the Zotero add-on. The
+**Zotero Reference Test pane**, accessible via
+"chrome://zotero/content/tools/csledit.xul", allows you to edit a style with
+instant previewing, again using the items selected in your Zotero library.
