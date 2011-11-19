@@ -139,22 +139,21 @@ for well-formedness and schema validation. Suitable editors include `Notepad++ <
 jEdit
 '''''
 
-|link| `jEdit <http://www.jedit.org/>`_ is an open source cross-platform
-Java-based text editor, which can be turned into a powerful XML editor by
-installing the "XML" plugin. Follow these instructions to set up jEdit for
-editing CSL styles and locales:
+`jEdit <http://www.jedit.org/>`_ is an open source cross-platform
+Java-based text editor. Many useful features for editing XML can be added by
+installing its "XML" plugin:
 
 1. Install jEdit
-2. Run jEdit, and open the Plugin Manager ("Plugins" > "Plugin Manager..."). Go
+2. Run jEdit, and open the *Plugin Manager* ("Plugins" > "Plugin Manager..."). Go
    to the "Install" tab, select the "XML" plugin and click the "Install" button
    (this will also install the "SideKick" plugin). The plugin will add an "XML"
    menu entry in the "Plugins" menu.
 3. CSL XML files should preferably be indented with 2 spaces per level.
    Indentation settings can be set via "Utilities" > "Global Options..." under
    jEdit/Editing. Set "Tab width" and "Indent width" to "2", and check the "Soft
-   (emulated with spaces) tabs" checkbox. You can now automatically (re)indent
-   your XML file via "Plugins" > "XML" > "Indent XML".
-4. To enable real-time validation against the CSL schema, |link| `download
+   (emulated with spaces) tabs" check box. You can now automatically (re)indent
+   your XML file via "Plugins" > "XML" > "Indent XML" (note that version 2.8.0 of the XML plugin has a bug that in some cases strips spaces from attribute values; this should be fixed in the next release).
+4. To enable real-time validation against the CSL schema, `download
    <https://github.com/citation-style-language/schema/zipball/v1.0>`_ (and
    unzip) the CSL 1.0 schema. Select the schema in jEdit ("Plugins" > "XML" >
    "Set Schema...", click the "Browse..." button, and select the "csl.rnc"
