@@ -164,39 +164,13 @@ XML Validators
 ^^^^^^^^^^^^^^
 
 Instead of validating directly in the text editor, you can also use a dedicated
-XML validator. Validators that support the Relax NG Compact format of the CSL
-schema include the command-line tools `Jing
-<http://www.thaiopensource.com/relaxng/jing.html>`_ and `RNV
-<http://www.davidashen.net/rnv.html>`_, and the online Jing-powered
-`Validator.nu <http://validator.nu/>`_.
-
-Validating with Validator.nu
-''''''''''''''''''''''''''''
-
-To use the online XML validator `Validator.nu <http://validator.nu/>`_:
-
-1. Select the style you want to validate. When using "Address" option, provide
-   the URL to the style. With "File Upload", select the style file on your
-   computer. With "Text Field", paste the style code into the text box.
-
-2. Enter the URL to the CSL 1.0 schema into the "Schemas" text field:
-   https://github.com/citation-style-language/schema/raw/v1.0/csl.rnc
-
-3. Check the "Be lax about HTTP Content-Type" check-box and select the "XML;
-   don't load external entities" option in the "Parser" drop-down menu.
-   
-4. Click the "Validate" button. While you can generally ignore warnings, you
-   should pay attention to errors. If your style is well-formed and conforms to
-   the CSL schema, you will get the message:
-
-    | The document validates according to the specified schema(s) and to
-    | additional constraints checked by the validator.
+XML validator. See `<Validation>`_ for more information.
 
 Zotero's Reference Test and Preview panes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The `Zotero <http://www.zotero.org>`_ reference manager comes with two
-tools for editing CSL styles. After installing the Zotero Firefox add-on, you
+CSL tools. After installing the Zotero Firefox add-on, you
 can access the `Zotero Preview pane <http://www.zotero.org/support/dev/citation_styles/preview_pane>`_ by entering
 "chrome://zotero/content/tools/cslpreview.xul" in the Firefox address bar. The
 Preview pane generates citations and bibliographies for all installed CSL
