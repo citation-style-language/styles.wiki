@@ -26,11 +26,11 @@ A reference manager that uses CSL to format references needs:
 
 - **CSL styles**, describing the different citation styles
 
-- **item metadata**, the bibliographic details of the cited resource (e.g., a cited book's title, authors, etc.).
+- **item metadata**, the bibliographic details of the cited resources (e.g., a cited book's title, authors, etc.).
 
-- a **CSL processor** to process the CSL style. Zotero and Mendeley both use the open source JavaScript `citeproc-js <https://bitbucket.org/fbennett/citeproc-js/wiki/Home>`_ CSL processor.
+- a **CSL processor**, to process the CSL style. Zotero and Mendeley both use the open source JavaScript `citeproc-js <https://bitbucket.org/fbennett/citeproc-js/wiki/Home>`_ CSL processor.
 
-- **CSL locale files**. CSL supports automatic localization of styles. A single style can be used to format references in any language. The locale files provide default localization data (e.g., translations of common terms like "in" and "and, date formats, and grammar preferences) for a selection of languages.
+- **CSL locale files**. CSL supports automatic localization of styles. A single CSL style can be used to format references in any language. The locale files provide default localization data (e.g., translations of common terms like "in" and "and, date formats, and grammar preferences) for a selection of languages.
 
 - **citing details**. Many reference managers have word processor plugins so that citations and bibliographies can be easily inserted in manuscripts. In this case, the item metadata is supplemented by details on how the items are cited in the manuscript (e.g. the order in which the items are cited, which items are cited together in a single citation, etc.).
 
@@ -134,4 +134,4 @@ Preview pane generates citations and bibliographies for all installed CSL
 styles, using the items selected in your local Zotero library. The
 `Zotero Reference Test pane <http://www.zotero.org/support/dev/citation_styles/reference_test_pane>`_, accessible via
 "chrome://zotero/content/tools/csledit.xul", allows you to edit a style with
-instant previewing, again using items from your Zotero library.
+instant previewing, again using items from your Zotero library. Users of Zotero Standalone can access these tools through the Zotero preferences panel.
