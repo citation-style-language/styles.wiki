@@ -134,7 +134,7 @@ Text/XML editors
 CSL styles and locales can be edited with any plain text editor. However, editors with XML support can make editing easier with features like automatic indenting, tag closing, and real-time testing
 for well-formedness and schema validation. Suitable editors include `Notepad++ <http://notepad-plus-plus.org/>`_ for Windows, `TextWrangler <http://www.barebones.com/products/textwrangler/>`_ for MacOS X, and the cross-platform
 `<oXygen/> XML Editor <http://www.oxygenxml.com/>`_ (commercial), `GNU Emacs <http://www.gnu.org/software/emacs/>`_ (in `nXML mode <http://www.thaiopensource.com/nxml-mode/>`_) and 
-`jEdit <http://www.jedit.org/>`_ (with its `XML plugin <jEdit>`_). The latter is described in more detail below.
+`jEdit <http://www.jedit.org/>`_ (with its `XML plugin <jEdit>`_).
 
 XML Validators
 ^^^^^^^^^^^^^^
