@@ -6,18 +6,14 @@ Introduction to Editing CSL
 Preface
 ~~~~~~~
 
-This is an introduction to the Citation Style Language (CSL) and the
-technologies it uses (e.g., XML), and a tutorial for creating and modifying CSL
-styles and locale files. This guide does not discuss all the features of CSL.
-For that, you can consult the (more technical) `CSL 1.0 specification`_,
-which we will reference throughout this guide.
+This is an introduction to the Citation Style Language (CSL) and a tutorial for editing CSL styles. A more comprehensive (but also more technical) overview of CSL is available in the form of the `CSL 1.0 specification`_.
 
 .. _CSL 1.0 specification: http://citationstyles.org/downloads/specification.html
 
 What is CSL?
 ~~~~~~~~~~~~
 
-Citations are crucial in scholarly communication, but manually formatting references is a laborious task. The burden is increased by the diversity of citation styles, as journals and publishers often use their own citation style format. Luckily, reference management programs like Zotero can be used to automatically generate citations and bibliographies. To format references in the desired style, these programs need descriptions of each style in a computer-readable format, like the Citation Style Language (CSL).
+Citations are crucial in scholarly communication, but manually formatting references is a laborious task. The burden is increased by the diversity of citation styles, as journals and publishers often use their own citation style format. Luckily, reference management programs like Zotero can be used to automatically generate citations and bibliographies. To format references in the desired style, these programs need descriptions of each style in a computer-readable format. The open XML-based Citation Style Language (CSL) is such a format.
 
 CSL Infrastructure
 ^^^^^^^^^^^^^^^^^^
