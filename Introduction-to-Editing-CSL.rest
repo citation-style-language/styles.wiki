@@ -26,7 +26,7 @@ A reference manager that uses CSL to format references needs:
 
 - a **CSL processor**, to process the CSL style. Zotero and Mendeley both use the open source JavaScript `citeproc-js <https://bitbucket.org/fbennett/citeproc-js/wiki/Home>`_ CSL processor.
 
-- **CSL locale files**. CSL supports automatic localization of styles. A single CSL style can be used to format references in any language. The locale files provide default localization data (e.g., translations of common terms like "in" and "and, date formats, and grammar preferences) for a selection of languages.
+- **CSL locale files**. CSL supports automatic localization of styles. A single CSL style can be used to format references in any language. The locale files provide default localization data (e.g., translations of common terms like "in" and "and", date formats, and grammar preferences) for a selection of languages.
 
 - **citing details**. Many reference managers have word processor plugins so that citations and bibliographies can be easily inserted in manuscripts. In this case, the item metadata is supplemented by details on how the items are cited in the manuscript (e.g. the order in which the items are cited, which items are cited together in a single citation, etc.).
 
