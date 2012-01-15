@@ -8,6 +8,8 @@ Styles that are submitted to the style repository must conform to the following 
 4. The style must be released under the Creative Commons Attribution-Share Alike 3.0 License (set with the ```<rights/>``` element). Use the text "This work is licensed under a Creative Commons Attribution-Share Alike 3.0 License: http://creativecommons.org/licenses/by-sa/3.0/".
 5. If your style is largely derived from an existing style, delete the original listing of authors and contributors listed, and point to the original template style with a link in the style's info section, e.g. ```<link href="http://www.zotero.org/styles/original-style" rel="template"/>```
 6. If your style only targets a single language (e.g. US English if you're submitting a style for an American journal), set the ```default-locale``` attribute on ```<style/>``` to the desired locale ("en-US" for US English; for the list of available locales, see https://github.com/citation-style-language/locales/wiki).
-7. Make sure that your style [[validates|Validation]] against the CSL schema.
+7. If the style is for a journal, include the ISSN number(s) in the info section as ```<issn>1234-5678</issn>```
+8. To facilitate future updates of the style, include a link to an link to a style guide (or "instructions for authors") in the info section whenever possible, marked as documentation, e.g. <link href="http://www.styleguide.edu" rel="documentation"/>
+9. Make sure that your style [[validates|Validation]] against the CSL schema.
 
 Finally, while not a strict requirement, we prefer XML that is indented with 2 spaces per level.
