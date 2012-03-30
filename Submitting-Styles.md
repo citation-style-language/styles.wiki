@@ -2,9 +2,10 @@
 
 Before submitting a style for inclusion in the style repository, make sure that your (modified) style [[validates|https://github.com/citation-style-language/styles/wiki/Validation]] and meets our [[style requirements]].
 
-There are three ways to submit styles. When submitting modifications to an existing style, please create a pull request using either the GitHub website (option A) or a git client (option C; for advanced users). If you have difficulty figuring out option A, you can create a gist instead (option B). When submitting a new style, use option B or, preferably, C.
+There are three ways to submit styles. When submitting correction or improvement for an existing style, please create a pull request using either the GitHub website (option A) or a git client (option C; for advanced users). If you have difficulty figuring out option A, you can create a gist instead (option B). When submitting a new style, use option B or, preferably, C.
 
 ## (A) Edit a Style using the GitHub Website
+_Note that this method is only suited for corrections or improvements of existing styles. If you are submitting a new style - even if it contains only small modifications from an existing style - see (B) or (C) below._
 
 1. Create a GitHub.com account and sign in.
 2. Go to https://github.com/citation-style-language/styles, and find the style you want to change (dependent styles are stored in the "dependent" directory)
