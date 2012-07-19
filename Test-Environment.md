@@ -1,4 +1,6 @@
-# Test Environment [![Build Status](https://secure.travis-ci.org/citation-style-language/styles.png?branch=development)](http://travis-ci.org/citation-style-language/styles)
+# Test Environment
+
+[![Build Status](https://secure.travis-ci.org/citation-style-language/styles.png?branch=development)](http://travis-ci.org/citation-style-language/styles)
 
 To maintain the quality of the styles in the official repository, we have set up an environment for quality-control testing in the repository's [development branch](https://github.com/citation-style-language/styles/tree/development). After every commit to this branch, the tests will be executed on [Travis CI](http://travis-ci.org/#!/citation-style-language/styles) in order to alert us should new (or newly updated) styles break any of the quality control rules.
 
