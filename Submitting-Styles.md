@@ -24,4 +24,4 @@ Visit http://gist.github.com, and paste the style code into the text box. Give t
 
 ## (C) Use a git Client
 
-Start by [[forking|http://help.github.com/fork-a-repo/]] the [[style repository|https://github.com/citation-style-language/styles]]. Commit your changes, and create a [[pull request|http://help.github.com/send-pull-requests/]]. You can use your git client of choice, but we can recommend [[SmartGit|http://www.syntevo.com/smartgit/index.html]].
+Start by [[forking|http://help.github.com/fork-a-repo/]] the [[style repository|https://github.com/citation-style-language/styles]]. Commit your changes, and create a [[pull request|http://help.github.com/send-pull-requests/]]. You can use your git client of choice, such as [[GitHub for Mac|http://mac.github.com/]], [[GitHub for Windows|http://windows.github.com/]], or [[SmartGit|http://www.syntevo.com/smartgit/index.html]].
