@@ -42,3 +42,7 @@ Or, if you would like a more verbose output of all tests, you can switch to a di
     $ bundle exec rspec spec --format documentation
 
 Will print a summary of all tests for each style.
+
+### Windows
+
+For colored output of the test results on Windows, [see this guide](http://softkube.com/blog/ansi-command-line-colors-under-windows/).
