@@ -15,9 +15,7 @@ Once Ruby is installed on your computer, it is easy to setup the test environmen
     $ git clone https://github.com/citation-style-language/styles.git
     $ cd styles
 
-Now you can checkout the development branch:
-
-    $ git checkout -t origin/development
+You should work directly on the master branch.
 
 Next, we will install all requirements using [Bundler](http://gembundler.com/) (run `[sudo] gem install bundler` to make sure you have the latest version installed). Please note that depending on how Ruby is installed on your system you might need administrator privileges to install Ruby Gems, therefore, we have prefixed the commands with an optional `[sudo]`:
 
