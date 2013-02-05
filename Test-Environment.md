@@ -10,6 +10,8 @@ If you are a style author, maintainer or would like to contribute to an existing
 
 Before installing the test environment, please make sure that Ruby is available on you computer. If Ruby is not installed, please follow the [official instructions](http://www.ruby-lang.org/en/downloads/) on how to install it on your operating-system. The test environment should work on all current releases of Ruby and is backwards compatible with version 1.8.7. Some of our tests involve RelaxNG schema validation; these tests are based on [libxml](http://www.xmlsoft.org/) via [Nokogiri](http://nokogiri.org/). Please see these [operating-system specific instructions](http://nokogiri.org/tutorials/installing_nokogiri.html) if you have any problems installing the test setup because of these requirements.
 
+**Note: it seems in Ruby 1.8.7 you can get some failures with [] and {} comparison failing**
+
 Once Ruby is installed on your computer, it is easy to setup the test environment. First, clone into the official repository (if you have previously cloned the repository you can skip this step):
 
     $ git clone https://github.com/citation-style-language/styles.git
