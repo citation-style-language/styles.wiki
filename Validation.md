@@ -4,7 +4,7 @@ Validation is the most important form of quality control for styles and [[locale
 
 ## csl-validator.js
 
-The easiest way to validate styles and locale files is online at [[http://simonster.github.com/csl-validator.js/]]. Just paste in your style or locale and click the "Validate" button to validate against the CSL 1.0 schema. If there aren't any validation errors you will get the message "Validation successful.".
+The easiest way to validate styles and locale files is online at [[http://simonster.github.com/csl-validator.js/]]. Just paste in your style or locale and click the "Validate" button to validate against the CSL 1.0.1 schema. If there aren't any validation errors you will get the message "Validation successful.".
 
 ## Validator.nu
 
