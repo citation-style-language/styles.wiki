@@ -43,6 +43,20 @@ Or, if you would like a more verbose output of all tests, you can switch to a di
 
 Will print a summary of all tests for each style.
 
+### Testing styles in isolation
+
+With the growing number of styles and tests available in the repository the number of test cases to execute has risen into the range of 100,000 – for obvious reasons, execution may take up to a few minutes on your computer. In order to allow for quicker feedback-loops when working on styles, you can set the environment variable CSL_TEST to control which styles to include in the test.
+
+The CSL_TEST variable may contain a list of file names (separated by spaces) of styles to include; please note that the name should be the file's full base-name including the '.csl' extension, however, for additional flexibility, you can include regular expression wildcards as well.
+
+    $ CSL_TEST="apa.csl vancouver.csl" bundle exec rspec spec
+
+    $ CSL_TEST="chicago.*" bundle exec rspec spec
+
+Finally, you can set the CSL_TEST variable to the special value 'git'; by doing that you can limit the styles to be included in the test run to those styles which are currently marked as modified in your local git repository.
+
+    $ CSL_TEST="git" bundle exec rspec spec
+
 ### Windows
 
 For colored output of the test results on Windows, [see this guide](http://softkube.com/blog/ansi-command-line-colors-under-windows/).
