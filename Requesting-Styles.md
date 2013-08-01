@@ -7,15 +7,12 @@ A few members of the Zotero user community donate time to create and update CSL 
 1. Make sure that the style you're requesting isn't already available in the [[style repository|http://www.zotero.org/styles]]. If you're looking for a journal style, also check whether there is a style for the journal's publisher (as journals by the same publisher often share the same style), or for another journal by the same publisher. If you find the style your looking for, but under a different name, request a dependent style (see below).
 2. Search the [[Zotero forums|http://forums.zotero.org/]] to see if there is already a forum thread about the style you want to request. If there is a thread, you may be able to contribute crucial information that allows one of the community members to create it, or learn the (technical) reasons why the style cannot currently be supported.
 3. If you can't find an existing thread, create one in the [[Citation Styles section|http://forums.zotero.org/11/]] of the forums. Use "Style Request: [name of style]" for the title of your starting post. You post should include the following information:
-
   * The following two citations - for a journal article and a book chapter - correctly formatted according to the style you're requesting (they're provided here in APA).
-
-Campbell, J. L., & Pedersen, O. K. (2007). The varieties of capitalism and hybrid success. *Comparative Political Studies*, 40(3), 307–332. doi:10.1177/0010414006286542
-
-Mares, I. (2001). Firms and the welfare state: When, why, and how does social policy matter to employers? In P. A. Hall & D. Soskice (Eds.), *Varieties of capitalism. The institutional foundations of comparative advantage* (pp. 184–213). New York: Oxford University Press.
-
+       * Campbell, J. L., & Pedersen, O. K. (2007). The varieties of capitalism and hybrid success. *Comparative Political Studies*, 40(3), 307–332. doi:10.1177/0010414006286542
+       * Mares, I. (2001). Firms and the welfare state: When, why, and how does social policy matter to employers? In P. A. Hall & D. Soskice (Eds.), *Varieties of capitalism. The institutional foundations of comparative advantage* (pp. 184–213). New York: Oxford University Press.
   * The ISSN and EISSN of the journal. The [[NLM Catalog|http://www.ncbi.nlm.nih.gov/nlmcatalog]] is often the fastest way to look these up.
   * A link to online style documentation (e.g., the link to the "Instructions to Authors" section of a journal's website). It's also very useful to provide a link to a freely available paper formatted with the style you're requesting, as this often clarifies issues not discussed in the style guide (many closed access journals provide a free sample issue; you may also be able to find a freely available PDF of a recent journal paper (e.g., hosted on an author's homepage) by searching Google Scholar).
+
 4. Subscribe to (email) notifications for your thread. A community member might ask you for additional information, and this way you'll get notified when your style is done.
 
 ### Dependent Styles
