@@ -1,4 +1,6 @@
-At this point there are no dedicated tools to create or modify CSL styles. However, styles can be edited manually in any (plain) text editor (e.g. Notepad on Windows or TextEdit on Mac OS X). Note that text editors with XML support can be of great benefit by offering features like syntax highlighting and real-time validation. Popular choices are the [[oXygen XML Editor|http://www.oxygenxml.com/]], [[Emacs in nXML mode|http://www.thaiopensource.com/nxml-mode/]], and [[jEdit|http://www.jedit.org/]].
+To edit styles, you can use the [[Visual CSL Editor|http://editor.citationstyles.org/about/]], developed in a cooperation between Mendeley and Columbia University Library. Basic instructions are [[here|http://support.mendeley.com/customer/portal/articles/895771-getting-started-with-the-visual-csl-editor]].
+
+Alternatively, styles can be edited manually in any (plain) text editor (e.g. Notepad on Windows or TextEdit on Mac OS X). Note that text editors with XML support can be of great benefit by offering features like syntax highlighting and real-time validation. Popular choices are the [[oXygen XML Editor|http://www.oxygenxml.com/]], [[Emacs in nXML mode|http://www.thaiopensource.com/nxml-mode/]], and [[jEdit|http://www.jedit.org/]].
 
 Currently most documentation for editing CSL styles can be found at:
 
