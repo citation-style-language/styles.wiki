@@ -1,11 +1,13 @@
-# Style Requirements
+We have several rules in place for naming and formatting CSL styles. When making submissions to the style repository, please follow the guidelines below to help us keep the repository tidy.
 
-Styles submitted to the style repository must follow the following requirements:
+1. Avoid abbreviations in style titles. Acronyms can be stored in the dedicated `<title-short/>` element instead. For example:
 
-1. The style title should be written out in full. Use the `<title-short/>` element for commonly used acronyms, e.g.:
-`<title>Journal of Results</title>`  
-`<title-short>JOR</title-short>`
-2. The file name of the style must consist solely of lowercase roman letters (a-z), digits (0-9), single hyphens to separate words (-), and a ".csl" extension. In most cases the name should be written out in full, e.g. the style for the Journal of Results becomes "journal-of-results.csl", not "jor.csl". Diacritics such as umlauts should simply be dropped (e.g. "für" becomes "fur", not "fuer").
+   ```
+   <title>Journal of Results</title>  
+   <title-short>JOR</title-short>
+   ```
+
+2. File names of styles must consist solely of lowercase roman letters (a-z), digits (0-9), single hyphens to separate words (-), and end in a ".csl" extension. File names should be written out in full, e.g. "journal-of-results.csl", not "jor.csl". Drop diacritics such as umlauts (e.g. "für" becomes "fur", not "fuer").
 3. The style ID, set with the `<id/>` element, must be of the form "http://www.zotero.org/styles/file-name" (replace *file-name* with the actual file name without the ".csl" extension, e.g. "http://www.zotero.org/styles/journal-of-results" for _journal-of-results.csl_).
 4. The style self-link (set with `<link href="..." rel="self"/>`) , which indicates where the style can be found online, must match the style ID (e.g., `<link href="http://www.zotero.org/styles/journal-of-results" rel="self"/>`).
 5. The style must be released under the Creative Commons Attribution-ShareAlike 3.0 License (set with the `<rights/>` element). Use `<rights license="http://creativecommons.org/licenses/by-sa/3.0/">`
