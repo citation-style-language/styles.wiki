@@ -1,13 +1,13 @@
-When making submissions to the CSL style repository, please follow the formatting guidelines below:
+When preparing submissions to the CSL style repository, please follow the formatting guidelines below:
 
-1. Avoid abbreviations in style titles. Acronyms can be stored in the dedicated `<title-short/>` element instead. For example:
+1. Avoid abbreviations in the style title. An acronym can be stored in the dedicated `<title-short/>` element instead. For example:
 
    ```
    <title>Journal of Results</title>  
    <title-short>JOR</title-short>
    ```
 
-2. File names of styles must consist solely of lowercase roman letters (a-z), digits (0-9), single hyphens to separate words (-), and end in a ".csl" extension. File names should be written out in full, e.g. "journal-of-results.csl", not "jor.csl". Drop diacritics such as umlauts (e.g. "für" becomes "fur", not "fuer").
+2. The file name of the style may contain no characters other than lowercase roman letters (a-z), digits (0-9), single hyphens to separate words (-), and must end in a ".csl" extension. Avoid abbreviations in the file name as well, e.g. "journal-of-results.csl", not "jor.csl". Drop diacritics such as umlauts (e.g., "für" becomes "fur", not "fuer").
 3. The style ID, set with the `<id/>` element, must be of the form "http://www.zotero.org/styles/file-name" (replace *file-name* with the actual file name without the ".csl" extension, e.g. "http://www.zotero.org/styles/journal-of-results" for _journal-of-results.csl_).
 4. The style self-link (set with `<link href="..." rel="self"/>`) , which indicates where the style can be found online, must match the style ID (e.g., `<link href="http://www.zotero.org/styles/journal-of-results" rel="self"/>`).
 5. The style must be released under the Creative Commons Attribution-ShareAlike 3.0 License (set with the `<rights/>` element). Use 
