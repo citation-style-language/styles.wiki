@@ -34,10 +34,32 @@ When preparing submissions to the CSL style repository, please follow the format
    </info>
    ```
 
-6. If your style is derived from an existing style, delete the original listing of authors and contributors, and point to the original template style with a link in the style's info section, e.g. ```<link href="http://www.zotero.org/styles/original-style" rel="template"/>```
+6. If you started from another CSL style, delete the original style authors and contributors, and point to the original style with a template-link:
+
+   ```
+   <info>
+     <link href="http://www.zotero.org/styles/original-style" rel="template"/>
+   </info>
+   ```
+
 7. If your style only targets a single language (e.g. US English if you're submitting a style for an American journal), set the ```default-locale``` attribute on `<style/>` to the desired locale ("en-US" for US English; for the list of currently supported locales, see https://github.com/citation-style-language/locales/wiki). The language should also be mentioned in the style title, e.g. `<title>Journal of Results (German)</title>`, unless the language is English.
-8. If the style is for a journal, include the print and/or online ISSN number(s) in the info section as `<issn>1234-5678</issn>` and `<eissn>1234-5678</eissn>`.
-9. Include a documentation link to an online style guide (or "instructions for authors") in the info section whenever possible, e.g. `<link href="http://www.styleguide.edu" rel="documentation"/>`
-10. Make sure that your style [[validates|Validation]] against the CSL schema.
+8. If the style is for a journal, include the journal's print and online ISSN:
+
+   ```
+   <info>
+     <issn>0028-0836</issn>
+     <eissn>1476-4687</eissn>
+   </info>
+   ```
+
+9. Include a documentation-link to the online style guide (often the "instructions to authors" for journals), or, if no online documentation is available, to a webpage describing the printed style guide. We only accept styles into the repository for which documentation exists. E.g., 
+
+   ```
+   <info>
+     <link href="http://www.mhra.org.uk/Publications/Books/StyleGuide/download.shtml" rel="documentation"/>
+   </info>
+   ```
+
+10. Make sure that your finished style [[validates|Validation]] against the CSL schema.
 
 Finally, while not a strict requirement, we prefer XML that is indented with 2 spaces per level.
