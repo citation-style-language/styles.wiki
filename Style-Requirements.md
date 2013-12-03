@@ -42,7 +42,16 @@ When preparing submissions to the CSL style repository, please follow the format
    </info>
    ```
 
-7. If your style only targets a single language (e.g. US English if you're submitting a style for an American journal), set the ```default-locale``` attribute on `<style/>` to the desired locale ("en-US" for US English; for the list of currently supported locales, see https://github.com/citation-style-language/locales/wiki). The language should also be mentioned in the style title, e.g. `<title>Journal of Results (German)</title>`, unless the language is English.
+7. Unless your style needs to support multiple languages, select the desired locale code using the ```default-locale``` attribute on `<style/>`. E.g. "en-US" for US English (for our list of currently supported languages, see https://github.com/citation-style-language/locales/wiki). The language should also be mentioned in the style title, unless the language is English.
+
+   ```
+   <style xmlns="http://purl.org/net/xbiblio/csl" class="note" version="1.0" default-locale="de-DE">
+     <info>
+       <title>Zeitschrift für Soziologie (German)</title>
+     </info>
+   </style>
+   ```
+
 8. If the style is for a journal, include the journal's print and online ISSN:
 
    ```
