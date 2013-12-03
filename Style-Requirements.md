@@ -48,6 +48,7 @@ When preparing submissions to the CSL style repository, please follow the format
    <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="de-DE">
      <info>
        <title>Zeitschrift für Soziologie (German)</title>
+       <id>http://www.zotero.org/styles/zeitschrift-fur-soziologie</id>
      </info>
    </style>
    ```
