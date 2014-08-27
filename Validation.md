@@ -1,10 +1,14 @@
 # Validation
 
-Validation is the most important form of quality control for styles and [[locales|https://github.com/citation-style-language/locales/wiki]]. Only styles and locales that are valid XML and conform to the CSL schema can be expected to work correctly with all CSL-compatible applications.
+Validation is crucial in controlling the quality of CSL styles and [[locales|https://github.com/citation-style-language/locales/wiki]]. Only styles and locales that are valid XML and conform to the CSL schema can be expected to work correctly with all CSL-compatible applications.
+
+## CSL Validator
+
+Our first recommendation is our own [CSL Validator](http://validator.citationstyles.org/). Select the version of the CSL schema you wish to validate against, and select the file to validate. Styles and locales can be selected via URL, file upload, or copy and paste into a text field.
 
 ## csl-validator.js
 
-The easiest way to validate styles and locale files is online at [[http://simonster.github.io/csl-validator.js/]]. Just paste in your style or locale and click the "Validate" button to validate against the CSL 1.0.1 schema. If there aren't any validation errors you will get the message "Validation successful.".
+CSL styles and locale files can also be validated at [[http://simonster.github.io/csl-validator.js/]]. Just paste in your style or locale and click the "Validate" button to validate against the CSL 1.0.1 schema. If there aren't any validation errors you will get the message "Validation successful.".
 
 ## Validator.nu
 
