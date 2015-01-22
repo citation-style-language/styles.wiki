@@ -10,7 +10,7 @@ If the second field in the bibliography is flushed, then it should not have a sp
 
 **Fix**
 
-It seems possible to automatically delete the last prefix attribute in this pattern. No, critical case found. Moreover, no case with a different prefix beginning with a space found.
+Delete `prefix=" "` by hand, but it seems possible to automatically delete the last prefix attribute in this pattern. No, critical case found. Moreover, no case with a different prefix beginning with a space found.
 
 **History**
 
