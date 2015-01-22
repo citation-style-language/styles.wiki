@@ -19,8 +19,14 @@ Delete `prefix=" "` by hand, but it seems possible to automatically delete the l
 
 ## Adjacent spaces from suffix and prefix
 
-...
+**Search Pattern**
+
+    <[^/>]*suffix="[^"/>]* "[^/>]*/?>\s*\r\n\s*<[^/>]*prefix=" [^"/>]*"[^/>]*/?>
+
+**Fix**
+
+Manually look at every case and either (i) delete the space in suffix, (ii) delete the space in the prefix, (iii) use a group with `delimiter=" "`, or (iv) rewritte some parts of the style. This can take some time in order to not change the punctation. It may be possible to restrict the search pattern more, in order to obtain smaller sets of the same/similar replacements.
 
 **History**
 
-2015-01: [#1301](https://github.com/citation-style-language/styles/issues/1301)
+2015-01: [#1301](https://github.com/citation-style-language/styles/issues/1301) : ca. 300 hits in 230 files
