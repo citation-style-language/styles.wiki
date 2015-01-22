@@ -1,1 +1,1 @@
-Here we keep track of problematic CSL code patterns we have observed in the wild, and provides information on how they can be detected and corrected.
+Here we keep track of problematic CSL code patterns we have observed in the wild, and provide information on how they can be detected and corrected.
