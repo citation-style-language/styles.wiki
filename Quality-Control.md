@@ -1,12 +1,16 @@
-We love the CSL style repository, and try keep it in tip-top shape. Since we have thousands of styles and hundreds of contributors, we rely heavily on automated quality control and periodic maintenance. This page describes our best practices.
+We love the CSL style repository, and wish to keep it in tip-top shape. Since we have thousands of styles and hundreds of contributors, we rely heavily on automated quality control and periodic maintenance. This page describes our best practices.
 
 # Forks and Pull Requests
 
-preferably fork, branch, and create pull requests
+The "master" branch of the style repository stores the styles for the most recent CSL release. To allow changes to be reviewed before they end up in "master", we try to avoid committing changes directly to "master" as much as possible.
+
+Instead, we rely heavily on forks, branches, and pull requests. Only our maintainers have direct commit access to the repository. Contributors can fork the repository, make their changes in their copy of the repository (ideally in a branch), and create a pull request. This allows us to review your changes, and merge them into the official repository.
 
 # Travis CI
 
-godsend, checks repo and all incoming pull requests
+[Travis CI](https://travis-ci.org/) is a so-called Continuous Integration service that tightly integrates with GitHub. Travis is configured to run a series of checks on every commit that is made to the "master" branch, and on every commit in all incoming pull requests.
+
+Checks include validation of all CSL styles against the CSL schema, whether styles are named correctly, whether all dependent styles have a parent style, whether styles are correctly licensed, and much more. Only pull requests that pass all the Travis tests can be accepted into the repository.
 
 # Indentation, Ordering, and Escaping
 
