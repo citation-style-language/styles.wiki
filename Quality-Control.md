@@ -14,7 +14,11 @@ Checks include validation of all CSL styles against the CSL schema, whether styl
 
 # Indentation, Ordering, and Escaping
 
-https://github.com/citation-style-language/utilities/blob/master/csl-reindenting-and-info-reordering.py
+To keep styles consistently formatted, we run a [Python script](https://github.com/citation-style-language/utilities/blob/master/csl-reindenting-and-info-reordering.py) every few weeks or so. The script does the following:
+
+* reindent the XML code, using 2 spaces per indentation level
+* put the elements in the `</info>` section in a standard order
+* escape characters that are hard to identify by eye (such as the various dashes and spaces)
 
 # Extra-strict Validation
 
