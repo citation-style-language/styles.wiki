@@ -14,7 +14,7 @@ Checks include validation of all CSL styles against the CSL schema, whether styl
 
 # Indentation, Ordering, and Escaping
 
-To keep styles consistently formatted, we run a [Python script](https://github.com/citation-style-language/utilities/blob/master/csl-reindenting-and-info-reordering.py) every few weeks or so. The script does the following:
+To keep styles consistently formatted, we manually run a [Python script](https://github.com/citation-style-language/utilities/blob/master/csl-reindenting-and-info-reordering.py) every few weeks or so. The script does the following:
 
 * reindent the XML code, using 2 spaces per indentation level
 * put the elements in the `</info>` section in a standard order
@@ -22,7 +22,7 @@ To keep styles consistently formatted, we run a [Python script](https://github.c
 
 # Extra-strict Validation
 
-csl-repository.rnc
+Every so often, we also manually run a [bash script](https://github.com/citation-style-language/utilities/blob/master/style-qc.sh) that validates the styles against a [customized CSL schema](https://github.com/citation-style-language/schema/blob/master/csl-repository.rnc) that is extra strict, and includes requirements specific to our repository. 
 
 # Repairing Problematic Code Patterns
 
