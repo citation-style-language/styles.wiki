@@ -6,11 +6,23 @@ The "master" branch of the style repository stores the styles for the most recen
 
 Instead, we rely heavily on forks, branches, and pull requests. Only our maintainers have direct commit access to the repository. Contributors can fork the repository, make their changes in their copy of the repository (ideally in a branch), and create a pull request. This allows us to review your changes, and merge them into the official repository.
 
-# Travis CI
+# Travis CI and RSpec
 
-[Travis CI](https://travis-ci.org/) is a so-called Continuous Integration service that tightly integrates with GitHub. Travis is configured to run a series of checks on every commit that is made to the "master" branch, and on every commit in all incoming pull requests.
+[Travis CI](https://travis-ci.org/) is a so-called Continuous Integration service that runs a series of checks on every commit made to the "master" branch, and on every commit in incoming pull requests. Each Travis test run is called a "build".
 
-Checks include validation of all CSL styles against the CSL schema, whether styles are named correctly, whether all dependent styles have a parent style, whether styles are correctly licensed, and much more. Only pull requests that pass all the Travis tests can be accepted into the repository.
+If Travis doesn't detect any problems in your pull request, it will report that the build passed. Otherwise the build fails, and you will find a link to the build report that shows which tests failed. Add a new commit to your pull request, and Travis will start a new build and run all tests again. Only pull requests that pass all the Travis tests can be accepted into the repository.
+
+The tests are stored in the style repository itself. Among other things, they make sure that:
+
+* there are no styles with the same file name, title, or ISSN
+* all styles are named correctly, and have style IDs and "self" links matching the file names
+* all styles validate against the CSL schema
+* all styles have the correct license
+* all "template" and "independent-parent" links point to existing independent styles
+* all style macros are defined and used
+* the root directory contains all independent styles, and the "dependent" subdirectory all dependent styles
+
+It is possible to [[run the tests locally|Test-Environment]] on your computer, which is especially useful to frequent contributors.
 
 # Indentation, Ordering, and Escaping
 
