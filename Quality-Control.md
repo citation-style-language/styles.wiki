@@ -6,7 +6,7 @@ The "master" branch of the style repository stores the styles for the most recen
 
 Instead, we rely heavily on forks, branches, and pull requests. Only our maintainers have direct commit access to the repository. Contributors can fork the repository, make their changes in their copy of the repository (ideally in a branch), and create a pull request. This allows us to review your changes, and merge them into the official repository.
 
-# Travis CI and RSpec
+# Travis CI
 
 [Travis CI](https://travis-ci.org/) is a so-called Continuous Integration service that runs a series of checks on every commit made to the "master" branch, and on every commit in incoming pull requests. Each Travis test run is called a "build".
 
