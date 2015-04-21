@@ -1,4 +1,4 @@
-We greatly appreciate style contributed to CSL. However, given the wide usage of the CSL repository, we may refuse certain styles. In general, styles that will not be accepted into the repository include:
+We greatly appreciate styles contributed to CSL. However, given the wide usage of the CSL repository, we may refuse certain styles. In general, styles that will not be accepted into the repository include:
 
 * Styles for personal use, or for internal use in small- to mid-size organizations. This includes styles that are needed exclusively for use with an API (such as Zotero’s).
 * Styles for organizations that harm the scientific community. If a style is refused on these grounds, it will be open to the submitter to convince us of the organization's legitimacy.
