@@ -1,8 +1,14 @@
-We greatly appreciate styles contributed to CSL. However, given the wide usage of the CSL repository, we may refuse certain styles. In general, styles that will not be accepted into the repository include:
+The CSL style repository is unique in its kind, and an important resource for the users of products like Zotero, Mendeley, and Papers. To keep the repository tidy, we use some criteria to determine which styles to accept.
 
-* Styles for personal use, or for internal use in small- to mid-size organizations. This includes styles that are needed exclusively for use with an API (such as Zotero’s).
-* Styles for organizations that harm the scientific community. If a style is refused on these grounds, it will be open to the submitter to convince us of the organization's legitimacy.
-* Styles of insufficient quality. We will work with you to improve inadequate styles to the extent of time
-available, but will not accept style until they meet minimum quality standards.
+In general, we always accept:
 
-We make our decisions on a case-by-case basis. When in doubt, we will consult with other maintainers and, for issues of general concern, request input from other project members and the xbiblio mailing list. Anyone can appeal decisions on the mailing list.
+* styles for journals that accept open submissions, and for publishers thereof.
+* styles for published style guides, such as those from professional organizations, universities, and university departments.
+
+We might not accept:
+
+* styles for personal use, or for internal use within small- to mid-size organizations. In these cases, where the style author is likely to know everybody who might use the style, it's generally better to distribute the style yourself.
+* styles submitted solely for use with an API. The main case here is the [Zotero Web API](https://www.zotero.org/support/dev/web_api/v3/basics), which can be used to generate bibliographies online, but currently only works with styles from our repository.
+* styles of insufficient quality. All styles need to meet our [[Style Requirements]]. We usually are able to provide some assistance, but ultimately the submitter has to provide a style that meets our quality standards.
+
+Decisions are made on a case-by-case basis. If in doubt, we consult with other maintainers and, for issues of general concern, request input from other project members and the [xbiblio-devel](https://lists.sourceforge.net/lists/listinfo/xbiblio-devel) mailing list. Anyone can appeal decisions on the mailing list.
