@@ -1,6 +1,8 @@
-Please follow these formatting guidelines for submissions to the CSL style repository:
+Before submitting your style to the CSL style repository, please make sure it follows our requirements:
 
-1. Don't include abbreviations in the style title. Instead, use the `<title-short/>` element, e.g.:
+##### 1 - Title Abbreviations
+
+The style name in `<title/>` should be written out in full. To store a title abbreviation, use the `<title-short/>` element, e.g.:
 
    ```
    <info>
@@ -9,9 +11,15 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-2. Keep diacritics in the style title. E.g. "Associação Brasileira de Normas Técnicas" instead of "Associacao Brasileira de Normas Tecnicas".
+##### 2 - Title Diacritics
 
-3. If your style is for a single language, set the appropriate locale code with the ```default-locale``` attribute on `<style/>`. For a list of common languages and their locale codes, see https://github.com/citation-style-language/locales/wiki (e.g., the locale code for US English is "en-US"). When ```default-locale``` is used, include the chosen language in the style title, unless the language is English. For example:
+Don't remove diacritics from the style title. E.g. use `<title>Associação Brasileira de Normas Técnicas</title>` instead of `<title>Associacao Brasileira de Normas Tecnicas</title>`.
+
+##### 3 - Style Locale
+
+If your style is meant to be used in one particular language, set the `default-locale` attribute on `<style/>` to the appropriate locale code. For example, CSL styles for English-language journals should typically be set to US English ("en-US") or British English ("en-GB"). For a list of languages and their locale codes, see https://github.com/citation-style-language/locales/wiki.
+
+When using `default-locale`, add the chosen locale to the style title, unless the language is English. An example:
 
    ```
    <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="de-DE">
@@ -22,18 +30,21 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </style>
    ```
 
-4. The file name of a style should be based on its title, but may contain no characters other than lowercase roman letters (a-z), digits (0-9), and single hyphens (-). Please:
+##### 4 - File Name
+
+The file name of a style should be based on its title. However, file names may only contain lowercase roman letters (a-z), digits (0-9), and single hyphens (-), and must end with the ".csl" extension. To create the file name from the title:
 
   * replace capitals with lowercase letters
-  * replace spaces and apostrophes with hyphens (e.g., "Documents d'archéologie française (French)" becomes "documents-d-archeologie-francaise.csl")
   * replace ampersands with "and" (e.g., "Arts & Health" becomes "arts-and-health.csl")
+  * replace spaces and apostrophes with hyphens (e.g., "Documents d'archéologie française (French)" becomes "documents-d-archeologie-francaise.csl")
   * drop diacritics (e.g., "für" becomes "fur", not "fuer")
   * drop text between parentheses (e.g., "Ugeskrift for Læger (Danish)" becomes "ugeskrift-for-laeger.csl")
   * avoid abbreviations (e.g., use "modern-humanities-research-association.csl" instead of "mhra.csl")
+  * add the ".csl" extension
 
-  File names must end with the ".csl" extension.
+##### 5 - Style ID
 
-5. The style ID must be "http://www.zotero.org/styles/file-name", with "**file-name**" representing the style's file name without the ".csl" extension. E.g., "http://www.zotero.org/styles/modern-humanities-research-association" for "modern-humanities-research-association.csl":
+The style ID must be "http://www.zotero.org/styles/file-name", with "**file-name**" representing the style's file name without the ".csl" extension. E.g., "http://www.zotero.org/styles/modern-humanities-research-association" for "modern-humanities-research-association.csl":
 
    ```
    <info>
@@ -41,7 +52,9 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-6. The style's "self" link must match the style ID:
+##### 6 - "self" Link
+
+The style's "self" link, which tells where the style will available online, must match the style ID:
 
    ```
    <info>
@@ -49,7 +62,9 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-7. The style must be licensed under the Creative Commons Attribution-ShareAlike 3.0 License. Use the exact text below, without any hard line breaks for ``<rights/>``:
+##### 7 - License
+
+The style must be licensed under the Creative Commons Attribution-ShareAlike 3.0 License. Use the exact text below, without any hard line breaks for ``<rights/>``:
 
    ```
    <info>
@@ -57,7 +72,9 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-8. If you started from another CSL style, delete the original style authors and contributors, and point to the original style with a "template" link:
+##### 8 - "template" Link
+
+If you started from another CSL style, delete the original style authors and contributors, and point to the original style with a "template" link:
 
    ```
    <info>
@@ -65,7 +82,9 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-9. If the style is for a journal, please include the journal's print ISSN (``<issn/>``) and online ISSN (``<eissn/>``):
+##### 9 - ISSN and eISSN
+
+Journal styles should list the journal's print ISSN (``<issn/>``) and online ISSN (``<eissn/>``), if available:
 
    ```
    <info>
@@ -74,7 +93,9 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-10. Independent styles should have a "documentation" link that points to a description of the style's citation format. For journals this is typically the "instructions to authors" webpage. If a style guide is only available in print, provide a URL that allows us to locate a paper copy.
+##### 10 - "documentation" Link
+
+Independent styles should have a "documentation" link that points to a description of the style's citation format. For journals this is typically the "instructions to authors" webpage. If a style guide is only available in print, provide a URL that allows us to locate a paper copy.
 
    ```
    <info>
@@ -82,8 +103,12 @@ Please follow these formatting guidelines for submissions to the CSL style repos
    </info>
    ```
 
-11. Try to indent the style's XML with 2 spaces per level.
+##### 11 - XML Indentation
 
-12. Make sure that your finished style [[validates|Validation]] against the CSL schema.
+Indent the style's XML with 2 spaces per level. Some text editors support automatic indentation of XML. Alternatively, use our [style formatter](http://rintze.zelle.me/style-formatter/) tool.
+
+##### 12 - Validation
+
+Make sure your finished style [[validates|Validation]] against the CSL schema.
 
 That's it! You're ready to [submit](https://github.com/citation-style-language/styles/blob/master/CONTRIBUTING.md) your style!
