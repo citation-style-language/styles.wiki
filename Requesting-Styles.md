@@ -10,6 +10,8 @@ A few members of the Zotero user community donate time to create and update CSL 
   * The following two citations - for a journal article and a book chapter - correctly formatted according to the style you're requesting (they're provided here in APA). *Please provide exactly these citations, correctly formatted, not any example for a journal and book chapter*.
        * Campbell, J. L., & Pedersen, O. K. (2007). The varieties of capitalism and hybrid success. *Comparative Political Studies*, 40(3), 307–332. doi:10.1177/0010414006286542
        * Mares, I. (2001). Firms and the welfare state: When, why, and how does social policy matter to employers? In P. A. Hall & D. Soskice (Eds.), *Varieties of capitalism. The institutional foundations of comparative advantage* (pp. 184–213). New York: Oxford University Press.
+
+As this is frequently misunderstood, please make sure that your post contains a bibliography entry for the Mares book chapter and the Campbell & Pedersen journal article. Otherwise we'll ask you to add those, delaying the process.
   * The ISSN and EISSN of the journal. The [[NLM Catalog|http://www.ncbi.nlm.nih.gov/nlmcatalog]] is often the fastest way to look these up.
   * A link to online style documentation (e.g., the link to the "Instructions to Authors" section of a journal's website). It's also very useful to provide a link to a freely available paper formatted with the style you're requesting, as this often clarifies issues not discussed in the style guide (many closed access journals provide a free sample issue; you may also be able to find a freely available PDF of a recent journal paper (e.g., hosted on an author's homepage) by searching Google Scholar).
 
