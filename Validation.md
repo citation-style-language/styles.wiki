@@ -1,6 +1,8 @@
 # Validation
 
-Validation is crucial in controlling the quality of CSL styles and [[locales|https://github.com/citation-style-language/locales/wiki]]. Only styles and locales that are valid XML and conform to the CSL schema can be expected to work correctly with all CSL-compatible applications.
+We rely heavily on validation against the CSL schema to make sure all CSL styles and [[locale files|https://github.com/citation-style-language/locales/wiki]] are of sufficient quality. Only styles and locales that are valid XML and conform to the CSL schema can be expected to work correctly with all CSL-compatible applications.
+
+To validate your style or locale file, use one of the validators below.
 
 ## CSL Validator
 
