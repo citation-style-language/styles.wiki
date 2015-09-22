@@ -105,7 +105,7 @@ Independent styles should have a "documentation" link that points to a descripti
 
 ##### 11 - XML Indentation
 
-Indent the style's XML with 2 spaces per level. Some text editors support automatic indentation of XML. Alternatively, use our [style formatter](http://rintze.zelle.me/style-formatter/) tool.
+Indent the style's XML with 2 spaces per level. Some text editors support automatic indentation of XML. Alternatively, use our [style formatter](http://formatter.citationstyles.org/) tool.
 
 ##### 12 - Validation
 
