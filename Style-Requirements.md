@@ -103,11 +103,15 @@ Independent styles should have a "documentation" link that points to a descripti
    </info>
    ```
 
-##### 11 - XML Indentation
+##### 11 - Category
+
+Preferably, provide an optional `<category>`. See [specification](http://docs.citationstyles.org/en/latest/specification.html#info) for details.
+
+##### 12 - XML Indentation
 
 Indent the style's XML with 2 spaces per level. Some text editors support automatic indentation of XML. Alternatively, use our [style formatter](http://formatter.citationstyles.org/) tool.
 
-##### 12 - Validation
+##### 13 - Validation
 
 Make sure your finished style [[validates|Validation]] against the CSL schema.
 
