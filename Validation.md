@@ -2,17 +2,19 @@
 
 We rely heavily on validation against the CSL schema to make sure all CSL styles and [[locale files|https://github.com/citation-style-language/locales/wiki]] are of sufficient quality. Only styles and locales that are valid XML and conform to the CSL schema can be expected to work correctly with all CSL-compatible applications.
 
-To validate your style or locale file, use one of the validators below.
-
 ## CSL Validator
 
-Our first recommendation is our own [CSL Validator](http://validator.citationstyles.org/). Select the version of the CSL schema you wish to validate against, and select the file to validate. Styles and locales can be selected via URL, file upload, or copy and paste into a text field.
+To validate your style or locale file, please use our own [CSL Validator](http://validator.citationstyles.org/). Styles and locales can be selected via URL, file upload, or copy and paste into a text field.
 
-## csl-validator.js
+## Alternative validators
+
+If the [CSL Validator](http://validator.citationstyles.org/) website is down or doesn't work, you can try one of the validators below.
+
+### csl-validator.js
 
 CSL styles and locale files can also be validated at [[http://simonster.github.io/csl-validator.js/]]. Just paste in your style or locale and click the "Validate" button to validate against the CSL 1.0.1 schema. If there aren't any validation errors you will get the message "Validation successful.".
 
-## Validator.nu
+### Validator.nu
 
 You can also use [[Validator.nu|http://validator.nu/?schema=https%3A%2F%2Fgithub.com%2Fcitation-style-language%2Fschema%2Fraw%2Fv1.0.1%2Fcsl.rnc&parser=xml&laxtype=yes&showsource=yes]]:
 
@@ -21,6 +23,6 @@ You can also use [[Validator.nu|http://validator.nu/?schema=https%3A%2F%2Fgithub
   - (preselected if using the link above) In the "Parser" drop-down menu, select the "XML; don't load external entities" option. Also check the "Be lax about HTTP Content-Type" check-box.
   - Click the “Validate” button. If the style/locale is valid, you will get the message “The document validates according to the specified schema(s) and to additional constraints checked by the validator.”, or, if the style/locale is invalid, "There were errors.". Warnings can be ignored; only errors are important.
 
-## Other Validators
+### Local Validators
 
-You can validate your style/locale with any tool that offers XML validation and supports the RELAX NG Compact schema language. Examples are the editors [[Emacs|http://www.gnu.org/software/emacs/]] (when used with the [[nXML addon|http://www.thaiopensource.com/nxml-mode/]]) and the commercial [[oXygen XML Editor|http://www.oxygenxml.com/]] (both offer real-time validation), and the command-line utilities [[Jing|http://www.thaiopensource.com/relaxng/jing.html]] and [[RNV|http://www.davidashen.net/rnv.html]].
+You can also validate your style/locale on your own computer with any tool that offers XML validation and supports the RELAX NG Compact schema language. Examples are the editors [[Emacs|http://www.gnu.org/software/emacs/]] (when used with the [[nXML addon|http://www.thaiopensource.com/nxml-mode/]]) and the commercial [[oXygen XML Editor|http://www.oxygenxml.com/]] (both offer real-time validation), and the command-line utilities [[Jing|http://www.thaiopensource.com/relaxng/jing.html]] and [[RNV|http://www.davidashen.net/rnv.html]].
