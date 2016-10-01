@@ -40,6 +40,28 @@ Every so often, we also manually run a [bash script](https://github.com/citation
 
 _Here we keep track of problematic CSL code patterns we have observed in the wild, and provide information on how they can be detected and corrected._
 
+## Superscript on citation-number instead of whole citation
+
+In numeric styles where superscripted numbers are used, it's important to superscript the entire citation so that any punctuation is also superscripted, and e.g. use
+
+```xml
+<layout delimiter="," vertical-align="sup">
+  <text variable="citation-number"/>
+</layout>
+```
+
+instead of
+
+```xml
+<layout delimiter=",">
+  <text variable="citation-number" vertical-align="sup"/>
+</layout>
+```
+
+**History**
+
+2016-10: [#2256](https://github.com/citation-style-language/styles/issues/2256) : 47 hits
+
 ## Spaces if second field is flushed
 
 If the second field in the bibliography is flushed, then it should not have a space as a prefix.
