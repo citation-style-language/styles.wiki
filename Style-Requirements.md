@@ -78,7 +78,7 @@ If you started from another CSL style, delete the original style authors and con
 
    ```
    <info>
-     <link href="http://www.zotero.org/styles/human-resource-management-journal" rel="template"/>
+     <link href="http://www.zotero.org/styles/original-style" rel="template"/>
    </info>
    ```
 
