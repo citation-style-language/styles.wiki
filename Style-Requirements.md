@@ -42,6 +42,8 @@ The file name of a style should be based on its title. However, file names may o
   * avoid abbreviations (e.g., use "modern-humanities-research-association.csl" instead of "mhra.csl")
   * add the ".csl" extension
 
+You can use a 'slugify' tool like https://blog.tersmitten.nl/slugify/ to quickly lowercase titles and replace spaces by hyphens, although you may have to make some more changes by hand.
+
 ##### 5 - Style ID
 
 The style ID must be "http://www.zotero.org/styles/file-name", with "**file-name**" representing the style's file name without the ".csl" extension. E.g., "http://www.zotero.org/styles/modern-humanities-research-association" for "modern-humanities-research-association.csl":
