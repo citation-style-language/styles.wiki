@@ -2,21 +2,59 @@ Below are instructions to request new CSL styles and to report problems in exist
 
 We only have a few volunteers who respond to incoming requests, so please follow our instructions closely to make the process more efficient. While we typically work for free, we do charge for e.g. the creation of styles for universities or departments ([contact us](http://citationstyles.org/contact/) for pricing). You can also try to [[edit CSL styles|editing styles]] yourself.
 
-## New Styles
+## Requesting a New Style
 
-1. Make sure that the style you're requesting isn't already available in the [[style repository|http://www.zotero.org/styles]]. You can also search our styles by format by using our [[CSL style editor|http://editor.citationstyles.org/]] [[(documentation)|https://github.com/citation-style-editor/csl-editor/wiki/User-guide-for-the-CSL-Editor]]. Visit the “Search by Example” tab, and change one of the example references into the desired format. Clicking “Search” will show the CSL styles that most closely match your desired format. If you find the style your looking for, but under a different name, request a dependent style (see below).
-2. Search the [[Zotero forums|http://forums.zotero.org/]] to see if there is already a forum thread about the style you want to request. If there is a thread, you may be able to contribute crucial information that allows one of the community members to create it, or learn the (technical) reasons why the style cannot currently be supported.
-3. If you can't find an existing Zotero forums thread, create one. Use "Style Request: [name of style]" for the title of your starting post. You post should include the following information:
-  * The following two citations - for a journal article and a book chapter - correctly formatted according to the style you're requesting (they're provided here in APA). *Please provide exactly these citations, correctly formatted, not any example for a journal and book chapter*.
-       * In-text citation: e.g. (Campbell & Pedersen, 2007) or (1) etc.
-       * Campbell, J. L., & Pedersen, O. K. (2007). The varieties of capitalism and hybrid success. *Comparative Political Studies*, 40(3), 307–332. doi:10.1177/0010414006286542
-       * Mares, I. (2001). Firms and the welfare state: When, why, and how does social policy matter to employers? In P. A. Hall & D. Soskice (Eds.), *Varieties of capitalism. The institutional foundations of comparative advantage* (pp. 184–213). New York: Oxford University Press.   
-**As this is frequently misunderstood, please make sure that your post contains a bibliography entry for the Mares book chapter and the Campbell & Pedersen journal article. Otherwise we'll ask you to add those, delaying the process.**
-  * The ISSN and EISSN of the journal. The [[NLM Catalog|http://www.ncbi.nlm.nih.gov/nlmcatalog]] is often the fastest way to look these up.
-  * A link to online style documentation (e.g., the link to the "Instructions to Authors" section of a journal's website). 
-  * It's also very useful to provide a link to a freely available paper formatted with the style you're requesting, as this often clarifies issues not discussed in the style guide (many closed access journals provide a free sample issue; you may also be able to find a freely available PDF of a recent journal paper (e.g., hosted on an author's homepage) by searching Google Scholar).
+1. First, make sure the style you're requesting isn't already available. The easiest way to check this is to search the [[Zotero Style Repository|http://www.zotero.org/styles]], which has all our styles.
+2. If we don't have the style, try a quick search of the [[Zotero forums|http://forums.zotero.org/]] to see if there is already a Zotero forum thread for the style you want to request. If there is an existing thread, check whether you can provide any missing information that we might need to create the style. The thread might also contain (technical) reasons why we currently cannot support your style.
+3. If you can't find an existing Zotero forum thread, create a new one. Name your post "Style Request: [name of style]", and include the following information:
 
-4. Subscribe to (email) notifications for your thread. A community member might ask you for additional information, and this way you'll get notified when your style is done.
+    * A link to online style documentation (e.g. for a journal, this would generally be a link to the journal's "Instructions to Authors" section). 
+    * For journals, the journal's ISSN (print version) and/or e-ISSN (online version). If you can't find this information on the journal website, try looking up the journal in the [[NLM Catalog|http://www.ncbi.nlm.nih.gov/nlmcatalog]].
+    * Two citations, for a journal article and a book chapter, in the format of the style you're requesting. Create these citations for the two items shown below, the article by Campbell and Pedersen and book chapter by Mares. Provide both in-text citations and bibliographic entries. For e.g. the APA style, these citations would look like:
+
+      > In-text citation:  
+      > (Campbell & Pedersen, 2007)  
+      > (Mares, 2001)
+      >
+      > Bibliography:  
+      > Campbell, J. L., & Pedersen, O. K. (2007). The varieties of capitalism and hybrid success. *Comparative Political Studies*, *40*(3), 307–332. https://doi.org/10.1177/0010414006286542  
+      > Mares, I. (2001). Firms and the welfare state: When, why, and how does social policy matter to employers? In P. A. Hall & D. Soskice (Eds.), *Varieties of capitalism. The institutional foundations of comparative advantage* (pp. 184–213). New York: Oxford University Press.  
+
+      | Field               | Value                                                                            |
+      |---------------------|----------------------------------------------------------------------------------|
+      | Type                | article-journal                                                                  |
+      | Title               | The varieties of capitalism and hybrid success                                   |
+      | Author              | John L. Campbell, Ove K. Pedersen                                                |
+      | Issued              | 2007/3/1                                                                         |
+      | Container-title     | Comparative Political Studies                                                    |
+      | Volume              | 40                                                                               |
+      | Issue               | 3                                                                                |
+      | Page                | 307-332                                                                          |
+      | URL                 | http://cps.sagepub.com.turing.library.northwestern.edu/content/40/3/307.abstract |
+      | DOI                 | 10.1177/0010414006286542                                                         |
+      | ISSN                | 1552-3829                                                                        |
+      | JournalAbbreviation | Comp. Polit. Stud.                                                               |
+      | Language            | en-US                                                                            |
+      | Accessed            | 2010/7/26                                                                        |
+
+      | Field           | Value                                                                                   |
+      |-----------------|-----------------------------------------------------------------------------------------|
+      | Type            | chapter                                                                                 |
+      | Title           | Firms and the welfare state: When, why, and how does social policy matter to employers? |
+      | Author          | Isabela Mares                                                                           |
+      | Editor          | Peter A Hall, David Soskice                                                             |
+      | Issued          | 2001                                                                                    |
+      | Container-title | Varieties of capitalism. The institutional foundations of comparative advantage         |
+      | Page            | 184-213                                                                                 |
+      | Publisher       | Oxford University Press                                                                 |
+      | Publisher-place | New York                                                                                |
+      | Event-place     | New York                                                                                |
+      | ISBN            | 9780199247752                                                                           |
+      | Language        | en-US                                                                                   |
+
+    * Finally, if possible, also provide a link to a freely available paper formatted with the style you're requesting. Published papers often help clarify formatting requirements not discussed in the style guide. For journals that aren't open access, you can often find a free sample issue, or you maybe be able to find a freely available PDF of a recent journal article via e.g. Google Scholar.
+
+P.S. Instead of requesting a new style, you can also look for an existing CSL style that has a format identical or similar to what you're looking for. You can do this with our [[CSL style editor|http://editor.citationstyles.org/]]. Visit the “Search by Example” tab, and change one of the example references into the desired format (using the metadata of the selected item). Click “Search”, and the editor will show you the CSL styles that most closely match the format you provided. See also the [[user guide|https://github.com/citation-style-editor/csl-editor/wiki/User-guide-for-the-CSL-Editor]] of the CSL editor. 
 
 ### Dependent Styles
 
