@@ -58,8 +58,10 @@ P.S. Instead of requesting a new style, you can also look for an existing CSL st
 
 ### Dependent Styles
 
-Publications by the same publisher (e.g. "Nature" and "Nature Biotechnology") often share the same style. To avoid having to maintain exact duplicates in the [[style repository|http://www.zotero.org/styles]], CSL supports dependent styles. A dependent CSL style (e.g. "Nature Biotechnology") simply points to the more generic independent CSL style with the same style formatting ("Nature"). Creating dependent styles is much faster than creating independent styles, so please mention in your style request whether the requested style is already present in the [[style repository|http://www.zotero.org/styles]] under another name.
+Please tell us if we already have a CSL style with the format you're looking for, but with a different style name. For instance, journals from the same publisher (e.g. "Nature" and "Nature Biotechnology") often use the same style format. Other journals simply use one of the main style guides, such as APA.
+
+In these cases, we can create a *dependent style*. These dependent styles (e.g. the CSL style for "Nature Biotechnology") simply point to a regular *independent style* with the desired style format (e.g. the CSL style for "Nature"). Dependent styles don't define a style format themselves, and are much easier to create than independent styles.
 
 ## Reporting Style Errors
 
-Making requests for changes to existing CSL styles is very similar to requesting new styles. In many cases, there already will be a Zotero forum thread for your style of interest. Always make sure you have the most recent version of the style installed. Provide clear documentation for how the existing CSL style should be improved. We greatly appreciate you reporting errors in existing styles and will do our best to fix these quickly. 
+Requesting changes to existing CSL styles is very similar to requesting new styles. However, in this case, there will often already be a Zotero forum thread for your style of interest. Before posting, please make sure you have the most recent version of the style installed. In your post, give examples of how the existing CSL style format should change, and include the relevant excerpt from the style guidelines, or just give a link to the guidelines.
