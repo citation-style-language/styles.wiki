@@ -6,11 +6,11 @@ We only have a few volunteers who respond to incoming requests, so please follow
 
 1. First, make sure the style you're requesting isn't already available. The easiest way to check this is to search the [[Zotero Style Repository|http://www.zotero.org/styles]], which has all our styles.
 2. If we don't have the style, try a quick search of the [[Zotero forums|http://forums.zotero.org/]] to see if there is already a Zotero forum thread for the style you want to request. If there is an existing thread, check whether you can provide any missing information that we might need to create the style. The thread might also contain (technical) reasons why we currently cannot support your style.
-3. If you can't find an existing Zotero forum thread, create a new one. Name your post "Style Request: [name of style]", and include the following information:
+3. If you can't find an existing Zotero forum thread, create a new one. **If you have already started a thread, just update it; do not create a new one.** Name your post "Style Request: [name of style]", and include the following information:
 
     * A link to online style documentation (e.g. for a journal, this would generally be a link to the journal's "Instructions to Authors" section). 
     * For journals, the journal's ISSN (print version) and/or e-ISSN (online version). If you can't find this information on the journal website, try looking up the journal in the [[NLM Catalog|http://www.ncbi.nlm.nih.gov/nlmcatalog]].
-    * Two citations, for a journal article and a book chapter, in the format of the style you're requesting. Create these citations for the two items shown below, the article by Campbell and Pedersen and book chapter by Mares. Provide both in-text citations and bibliographic entries. For e.g. the APA style, these citations would look like:
+    * Two citations, for a journal article and a book chapter, in the format of the style you're requesting. **Create these citations for the two items shown below, the article by Campbell and Pedersen and book chapter by Mares. If your request does not contain these specific citations, you will be asked to revise it**. Provide both in-text citations and bibliographic entries. For e.g. the APA style, these citations would look like:
 
       > In-text citation:  
       > (Campbell & Pedersen, 2007)  
