@@ -11,6 +11,8 @@ The style name in `<title/>` should be written out in full. To store a title abb
    </info>
 ```
 
+For university department styles (and other institutional styles), always put the name of the institution before the name of the department. Institutional styles may also mention the type of style (e.g. "Vancouver", "APA", or "Harvard") in the title. Use hyphens to separate these elements, e.g. "Oxford Brookes University - Faculty of Health and Life Sciences - Harvard". 
+
 ##### 2 - Title Diacritics
 
 Don't remove diacritics from the style title. E.g. use `<title>Associação Brasileira de Normas Técnicas</title>` instead of `<title>Associacao Brasileira de Normas Tecnicas</title>`.
