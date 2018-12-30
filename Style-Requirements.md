@@ -4,12 +4,12 @@ Before submitting your style to the CSL style repository, please make sure it fo
 
 The style name in `<title/>` should be written out in full. To store a title abbreviation, use the `<title-short/>` element, e.g.:
 
-   ```
+```xml
    <info>
      <title>Modern Humanities Research Association</title>
      <title-short>MHRA</title-short>
    </info>
-   ```
+```
 
 ##### 2 - Title Diacritics
 
@@ -21,14 +21,14 @@ If your style is meant to be used in one particular language, set the `default-l
 
 When using `default-locale`, add the chosen locale to the style title, unless the language is English. An example:
 
-   ```
+```xml
    <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="de-DE">
      <info>
        <title>Zeitschrift für Soziologie (German)</title>
        <id>http://www.zotero.org/styles/zeitschrift-fur-soziologie</id>
      </info>
    </style>
-   ```
+```
 
 ##### 4 - File Name
 
@@ -48,62 +48,62 @@ You can use a 'slugify' tool like https://blog.tersmitten.nl/slugify/ to quickly
 
 The style ID must be "http://www.zotero.org/styles/file-name", with "**file-name**" representing the style's file name without the ".csl" extension. E.g., "http://www.zotero.org/styles/modern-humanities-research-association" for "modern-humanities-research-association.csl":
 
-   ```
+```xml
    <info>
      <id>http://www.zotero.org/styles/modern-humanities-research-association</id>
    </info>
-   ```
+```
 
 ##### 6 - "self" Link
 
 The style's "self" link, which tells where the style will available online, must match the style ID:
 
-   ```
+```xml
    <info>
      <link href="http://www.zotero.org/styles/modern-humanities-research-association" rel="self"/>
    </info>
-   ```
+```
 
 ##### 7 - License
 
 The style must be licensed under the Creative Commons Attribution-ShareAlike 3.0 License. Use the exact text below, without any hard line breaks for ``<rights/>``:
 
-   ```
+```xml
    <info>
      <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
    </info>
-   ```
+```
 
 ##### 8 - "template" Link
 
 If you started from another CSL style, delete the original style authors and contributors, and point to the original style with a "template" link:
 
-   ```
+```xml
    <info>
      <link href="http://www.zotero.org/styles/original-style" rel="template"/>
    </info>
-   ```
+```
 
 ##### 9 - ISSN and eISSN
 
 Journal styles should list the journal's print ISSN (``<issn/>``) and online ISSN (``<eissn/>``), if available:
 
-   ```
+```xml
    <info>
      <issn>0028-0836</issn>
      <eissn>1476-4687</eissn>
    </info>
-   ```
+```
 
 ##### 10 - "documentation" Link
 
 Independent styles should have a "documentation" link that points to a description of the style's citation format. For journals this is typically the "instructions to authors" webpage. If a style guide is only available in print, provide a URL that allows us to locate a paper copy.
 
-   ```
+```xml
    <info>
      <link href="http://www.mhra.org.uk/Publications/Books/StyleGuide/download.shtml" rel="documentation"/>
    </info>
-   ```
+```
 
 ##### 11 - XML Indentation
 
